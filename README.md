@@ -4,4 +4,4 @@ I had Grok Bot watch this video tutorial and summarize what it teaches. I then h
 
 Original video: https://x.com/huxlab/status/2132497692970598434
 
-Download: [work-standard-handoff-english-full.md
+Download: [work-standard-handoff-english-full.md]
